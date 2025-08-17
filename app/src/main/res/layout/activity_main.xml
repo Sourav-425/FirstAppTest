@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#121212"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:text="Score: 0"
+        android:textSize="36sp"
+        android:textColor="#00FFAA"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium" />
+
+    <Button
+        android:id="@+id/tapButton"
+        android:text="Tap Me!"
+        android:textSize="20sp"
+        android:textColor="#121212"
+        android:backgroundTint="#00FFAA"
+        android:layout_below="@id/scoreTextView"
+        android:layout_marginTop="50dp"
+        android:layout_centerHorizontal="true"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:elevation="8dp"
+        android:fontFamily="sans-serif-medium" />
+
+    <Button
+        android:id="@+id/resetButton"
+        android:text="Reset"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF5555"
+        android:layout_below="@id/tapButton"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:elevation="6dp"
+        android:fontFamily="sans-serif" />
+
+</RelativeLayout>
